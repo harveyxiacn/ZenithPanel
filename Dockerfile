@@ -46,7 +46,7 @@ RUN chmod 755 ./build.sh && go mod download all
 RUN GOOS=${TARGETOS:-linux} GOARCH=${TARGETARCH:-amd64} SINGBOX_OUTPUT=/out/sing-box ./build.sh
 
 # Final Runtime Image
-FROM alpine:3.23@sha256:fd791d74b68913cbb027c6546007b3f0d3bc45125f797758156952bc2d6daf40
+FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 WORKDIR /opt/zenithpanel
 
 # Pinned proxy engine versions — update these when a new release is desired.
